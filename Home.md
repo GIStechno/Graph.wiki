@@ -6,5 +6,3 @@
 
 
 # Binary Tree Data Visualization
-
-![BT_DataVisualization_CAKIT](https://user-images.githubusercontent.com/64214370/125660806-d6449017-08c7-4391-8d1e-e83a09634f7f.png)
